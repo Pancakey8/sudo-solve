@@ -2,7 +2,7 @@
 
 Sudoku solver written in SPARK.
 
-Proofs pass at ~--mode all~ and ~--level=0~.
+Proofs pass at ~--mode all~ and ~--level=2~.
 
 * Usage
 

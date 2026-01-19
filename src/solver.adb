@@ -93,7 +93,9 @@ is
         Post =>
           Row in Board_Index'Range
           and then Col in Board_Index'Range
-          and then (if Find_Empty'Result then B (Row, Col) = 0)
+          and then (if Find_Empty'Result
+                    then B (Row, Col) = 0
+                    else Board_All_Filled (B))
       is
       begin
          for I in B'Range (1) loop
@@ -115,6 +117,7 @@ is
    begin
       Have_Empty := Find_Empty (B, Row, Col);
       if not Have_Empty then
+         pragma Assert (Board_All_Filled (B));
          return True;
       end if;
 
@@ -126,6 +129,7 @@ is
             begin
                S := Solve (B);
                if S then
+                  pragma Assert (Board_All_Filled (B));
                   return True;
                else
                   B (Row, Col) := 0;
