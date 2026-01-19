@@ -1,0 +1,29 @@
+#+TITLE: Sudo Solve
+
+Sudoku solver written in SPARK.
+
+Proofs pass at ~--mode all~ and ~--level=0~.
+
+* Usage
+
+Takes a path to the input file as argument.
+
+The file must contain 81 digits in row-major order.
+
+This can be done on a single line,
+
+#+BEGIN_SRC
+.35.7 (...)
+#+END_SRC
+
+or it can be on a grid, with other fluff
+
+#+BEGIN_SRC
+----|----
+3 5 | . 7
+9 . | . 4
+#+END_SRC
+
+For empty digits, '.' or '0' may be used.
+
+Sudoku puzzles may be generated from [[https://qqwing.com/generate.html][QQWing]].
